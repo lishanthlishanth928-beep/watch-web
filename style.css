@@ -1,0 +1,597 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Jacques+Francois+Shadow&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --ff-primary: "Seaweed Script", cursive;
+    --ff-secondary: "inter", sans-serif;
+    --ff-desigin: "Diplomata SC", serif;
+    --ff-manage: "Jacques Francois Shadow", serif;
+    --ff-prodect: "Black Ops One", system-ui;
+    --ff-prodect: "Black Ops One", system-ui;
+    
+}
+body{
+    background-color: #1a1a1a;
+}
+nav {
+    background: linear-gradient(rgba(0, 0, 0, 0.5)), url("./img/bac-nav.jpg") center/cover no-repeat fixed;
+}
+
+.navbar {
+    display: flex;
+    backdrop-filter: blur(5px);
+    vertical-align: middle;
+    text-align: center;
+    justify-content: space-between;
+}
+
+.nav-img img {
+    width: 100px;
+    margin-left: 15px;
+}
+
+.navbar ul {
+    display: flex;
+    vertical-align: middle;
+    margin-top: 40px;
+    gap: 25px;
+}
+
+.navbar ul li {
+    list-style: none;
+}
+
+.navbar ul li a {
+    font-family: var(--ff-manage);
+    text-decoration: none;
+    color: #bcac4c;
+}
+
+.navbar ul li a:hover {
+    color: #bcac4c;
+}
+
+.navbar ul li a:hover {
+    background-image: linear-gradient(100deg, #bcac4c, #c0c0c0);
+    background-clip: text;
+    color: transparent;
+    transition: 2s;
+}
+
+.navbar ul li a::after {
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: var(--btn-clr);
+    display: block;
+    margin: auto;
+    margin-top: 2px;
+    transition: 0.5s;
+}
+
+.navbar ul li a:hover::after {
+    width: 100%;
+    margin-left: -1px;
+    border-radius: 30px;
+    background-image: linear-gradient(100deg, #bcac4c, #c0c0c0);
+    background-clip: line;
+    color: transparent;
+    transition: 2s;
+}
+
+.menu-bar button {
+    margin-top: 35px;
+    margin-right: 20px;
+}
+
+.btn-sty {
+    background-image: linear-gradient(100deg, #bcac4c, #c0c0c0);
+    border-radius: 15px;
+    font-weight: bold;
+    border: none;
+    height: 35px;
+    width: 110px;
+}
+.btn-sty:hover {
+    background-image: linear-gradient(100deg, #c0c0c0, #bcac4c);
+    color: #fff;
+    transition: 1.2s;
+}
+
+.menu-bar button:hover {
+    background-image: linear-gradient(100deg, #c0c0c0, #bcac4c);
+    color: #fff;
+    transition: 1.2s;
+}
+.person{
+    margin-top: 25px;
+    margin-right: 15px;
+    margin-bottom: -5px;
+    font-size: 25rem;
+}
+.menu {
+    display: none;
+}
+
+.hr-1 {
+    color: #bcac4c;
+    background-color: #bcac4c;
+}
+
+.nav-item {
+    color: #fff;
+    padding-bottom: 8rem;
+    text-align: center;
+}
+
+.nav-item img {
+    width: 320px;
+}
+
+.nav-item h1{
+    margin-top: -90px;
+    color: #bcac4c;
+}
+.nav-item h4{
+    color: #bcac4c;
+}
+.nav-item button{
+    margin-top: 20px;
+    height: 30px;
+    border-radius: 9px;
+}
+
+/* media-nav */
+@media (max-width:605px) {
+    .navbar ul {
+        display: none;
+    }
+
+    .navbar button {
+        margin-right: 45px;
+    }
+    .nav-item {
+        padding-bottom: 15.5rem;
+    }
+    .person{
+    
+    margin-right: 55px;
+    margin-left: -35px;
+    margin-bottom: -5px;
+    font-size: 25rem;
+}
+    .menu {
+        display: block;
+        margin-top: -30px;
+        margin-left: 160px;
+    }
+}
+
+/* ---nav-end--- */
+
+/* ---icon-start--- */
+.icon{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 2.5rem;
+    justify-content: space-around;
+}
+.icon-list{
+    color: #bcac4c;
+    text-align: center;
+    border: 1px solid #1a1a1a;
+    border-radius: 50%;
+    width: 250px;
+}
+
+.icon-list:hover{
+    transition: 0.3s;
+    transform: translateX(5px);
+  box-shadow: 0 0 8px #bcac4c;
+    border: 1px solid #bcac4c;
+    border-radius: 10px;
+    transition: 0.9s;
+}
+.icon-text{
+    padding-bottom: 20px;
+}
+/* --- content-start --- */
+content{
+    margin-bottom: 3rem;
+}
+.content-item h1{
+    color: #bcac4c;
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 4rem;
+}
+.content-item ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 10px;
+    gap: 5px;
+}
+.content-item ul li{
+    list-style: none;
+    border-radius: 90%;
+}
+.content-item ul li img:hover{
+    transition: 0.3s;
+    transform: translateX(5px);
+    box-shadow: 0 0 15px #bcac4c;
+    transition: 0.9s;
+}
+.content-item ul li img{
+    border: 2px solid #bcac4c;
+    border-radius: 50%;
+    width: 100px;
+    height: 90px;
+    margin-bottom: 4rem;
+}
+.content-item ul li img:hover{
+    transition: 0.9s;
+    transform: translateY(-10px); 
+    border-top: 2px solid #1a1a1a;
+    border-bottom: 2px solid #1a1a1a;
+}
+.content-img{
+    background-color: black;
+    height: 90px;
+}
+/* --- content-end --- */
+
+
+/* ---collection-start--- */
+.collection{
+    /* border: 1px solid #bcac4c;
+    border-radius: 15px;
+    width: 55rem; */
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 4rem;
+    /* margin-left: 9.5rem; */
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+    justify-content: space-around;
+}
+.collection p{
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+.collection-list{
+    display: flex;
+    
+}
+.collection-item-1{
+    background: linear-gradient(rgba(0, 0, 0, 0.8)), url("./img/expenstive-watch.jpg") center/cover no-repeat;
+    z-index: 100;
+    overflow: hidden;
+    border: 1px solid #bcac4c;
+    height: 180px;
+    width: 100%;
+    transition: 0.3s;
+    color: #fff;
+    text-align: center;
+    padding-top: 50px;
+    /* padding: 15px; */
+}
+.collection-item-1 h3{
+    z-index: 5;
+    color: #bcac4c;
+    margin-bottom: 5px;
+}
+.collection-item-1 a{
+    color: #bcac4c;
+}
+.collection-item-1:hover{
+     background: linear-gradient(rgba(0, 0, 0, 0.2)), url("./img/expenstive-watch.jpg") center/cover no-repeat;
+    transform: scale(0.9);
+    background: lab(from color l a b);
+    border-radius: 7px;
+}
+.collection-item-2{
+    background: linear-gradient(rgba(0, 0, 0, 0.8)), url("./img/mens-w.jpg") center/cover no-repeat;
+    border: 1px solid #bcac4c;
+    height: 220px;
+    width: 50%;
+    text-align: center;
+    padding-top: 70px;
+    /* padding: 15px; */
+}
+.collection-item-3{
+    background: linear-gradient(rgba(0, 0, 0, 0.8)), url("./img/womens\ -w.jpg") center/cover no-repeat;
+    border: 1px solid #bcac4c;
+    height: 220px;
+    width: 50%;
+    transition: 0.3s;
+    text-align: center;
+    padding-top: 70px;
+    /* padding: 15px; */
+}
+.collection-item-2:hover{
+    background: linear-gradient(rgba(0, 0, 0, 0.2)), url("./img/mens-w.jpg") center/cover no-repeat;
+    transform: scale(0.9);
+    border-radius: 7px;
+}
+.collection-item-3:hover{
+    background: linear-gradient(rgba(0, 0, 0, 0.2)), url("./img/womens\ -w.jpg") center/cover no-repeat;
+    transform: scale(0.9);
+    transition: 0.9s;
+    border-radius: 7px;
+}
+.collection-item-2 h3{
+    color: #bcac4c;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    /* padding-left: 25px; */
+}
+.collection-item-3 h3{
+    color: #bcac4c;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    /* padding-left: 25px; */
+}
+.collection-item-2 p{
+    color: #fff;
+}
+.collection-item-2 a{
+    color: #bcac4c;
+}
+.collection-item-3 p{
+    color: #fff;
+}
+.collection-item-3 a{
+    color: #bcac4c;
+} 
+
+/* ---media -start--- */
+@media (max-width:578px) {
+    .collection{
+        display: none;
+    }
+}
+/* @media (max-width:768px) {
+    .collection{
+        width: 480px;
+    }
+} */
+
+/* --- collection-end --- */
+
+.banner img{
+    background-size: cover;
+    width: 100%;
+    height: 250px;
+    margin-bottom: 3.5rem;
+}
+
+/* ---card-start--- */
+
+.card-name{
+    text-align: center;
+    color: #bcac4c;
+    margin-bottom: 3.5rem;
+}
+.card{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.card-list{
+    text-align: center;
+    border: 1px solid #bcac4c;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 220px;
+    margin-bottom: 3.5rem;
+}
+.card-list:hover{
+    transition: 0.3s;
+    transform: translateX(5px);
+  box-shadow: 0 0 8px #bcac4c;
+}
+.card-list img{
+    background-color: black;
+    width: 100%;
+    height: 230px;
+}
+.card-text{
+    color: #fff;
+    margin-top: 1rem;
+    margin-bottom: 1.5em;
+}
+.card-text h2{
+    color: #bcac4c;
+}
+.card-text h3{
+    color: #bcac4c;
+}
+.card-text del{
+    color: #868686;
+}
+
+/* ---card-end--- */
+
+/* ---shop-start--- */
+.main-shop{
+    text-align: center;
+    color: #bcac4c;
+    margin-bottom: 35px;
+}
+.main-shop h6{
+    color: #fff;
+    margin-top: 5px;
+}
+.shop{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-bottom: 3rem;
+}
+.shop-list{
+    border: 1px solid #bcac4c;
+    overflow: hidden;
+    filter: brightness(0.5);
+    border-radius: 5px;
+    height: 181.5px;
+    width: 150px;
+}
+.shop-list:hover{
+    filter: brightness(0.8);
+    overflow: hidden;
+    
+}
+.shop-list img{
+    width: 100%;
+}
+.shop-list img:hover{
+    transform: scale(1.1);
+}
+/*--- email-start --- */
+.email-list{
+    background: linear-gradient(rgba(0, 0, 0, 0.6)), url("./img/expenstive-watch.jpg") center/cover no-repeat fixed;
+}
+.email-item{
+    color: #fff;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.email-item h1{
+    color: #bcac4c;
+}
+.email-item p{
+    margin-bottom: 10px;
+}
+.email-item [type="email"]{
+    border-radius: 5px;
+    border: none;
+    height: 30px;
+    padding: 5px;
+    width: 22rem;
+}
+.email-item button{
+    border-radius: 5px;
+    margin-left: -94px;
+    height: 29.1px;
+    width: 90px;
+}
+.Rotate-image img:hover {
+  transform: scale(1.06) rotate(-300deg);
+  cursor: pointer;
+  box-shadow: 0 0 20px white;
+}
+/* ---email-end --- */
+
+/* --- footer-start --- */
+footer{
+    background-color: #1a1a1a;
+}
+.footer-img{
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.footer-img h2{
+    margin-top: 50px;
+}
+.footer-img span{
+    margin-top: 50px;
+    color: #bcac4c;
+}
+.footer-list{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    color: #fff;
+}
+.footer-item{
+    text-align: center;
+    justify-content: space-around;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.footer-item h2{
+    color: #bcac4c;
+    margin-bottom: 10px;
+}
+.footer-item h5{
+    text-align: left;
+    padding: 5px;
+    font-weight: lighter;
+    margin-left: 3rem
+}
+
+.footer-item h5:hover{
+
+  color: #bcac4c;
+}
+
+.footer-item h5::after{
+  content: '';
+  width: 0%;
+  height: 2px;
+  background: var(--btn-clr);
+  display: block;
+  margin: auto;
+  margin-top: 2px;
+  transition: 0.5s;
+}
+.footer-item h5:hover::after{
+  width: 80%;
+  margin-left: -1px;
+  border-radius: 30px;
+  background-image: linear-gradient(100deg,#c0c0c0, #bcac4c);
+  background-clip: line;
+  color: transparent;
+  transition: 2s;
+}
+.footer-item ul{
+    display: flex;
+    gap: 10px;
+    
+}
+.footer-item ul li{
+    list-style: none;
+}
+.footer-item ul{
+    display: flex;
+    gap: 10px;
+    
+}
+.footer-item ul li{
+    list-style: none;
+}
+.footer-item ul li img:hover{
+    background-color: #bcac4c;
+    border-radius: 50%;
+    transition: 0.5s;
+}
+.footer-text-1{
+    margin-top: 15px;
+    gap: 10px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.footer-itemul li:hover{
+    background-color: #bcac4c;
+}
+.footer-text h5{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 70px;
+    color: #fff;
+}
+.footer-text span{
+    color: #bcac4c;
+}
